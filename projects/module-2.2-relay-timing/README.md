@@ -1,4 +1,4 @@
-# superloop
+# module-2.2-relay-timing
 
 TODO: short description. ESP32-S3 DevKitC-1 (N16R8), Arduino framework, PlatformIO.
 
