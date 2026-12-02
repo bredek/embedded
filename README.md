@@ -12,6 +12,7 @@ A collection of my embedded projects. Each project lives in its own folder under
 | [advanced-c-blink](projects/advanced-c-blink) | ESP32-S3 DevKitC-1 (N16R8) | Embedded C++ blink with button-switched modes (interrupt, debounce, non-blocking) |
 | [step-trainer](projects/step-trainer) | ESP32-S3 DevKitC-1 (N16R8) | ADXL345 step counter with OLED, built in three firmware stages |
 | [relay-timing](projects/relay-timing) | ESP32-S3 DevKitC-1 (N16R8) | Relay timing (skeleton) |
+| [superloop](projects/superloop) | ESP32-S3 DevKitC-1 (N16R8) | Superloop (skeleton) |
 
 ## Layout
 
