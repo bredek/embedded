@@ -9,6 +9,9 @@ A collection of my embedded projects. Each project lives in its own folder under
 | [blink](projects/blink) | Freenove ESP32-S3 WROOM | Two LEDs with button-switched blinking modes |
 | [voltage-divider](projects/voltage-divider) | Freenove ESP32-S3 WROOM | Photoresistor voltage divider that switches a relay on in the dark |
 | [weather-wifi](projects/weather-wifi) | Freenove ESP32-S3 WROOM | Weather station over WiFi (work in progress) |
+| [advanced-c-blink](projects/advanced-c-blink) | ESP32-S3 DevKitC-1 (N16R8) | Embedded C++ blink with button-switched modes (interrupt, debounce, non-blocking) |
+| [step-trainer](projects/step-trainer) | ESP32-S3 DevKitC-1 (N16R8) | ADXL345 step counter with OLED, built in three firmware stages |
+| [relay-timing](projects/relay-timing) | ESP32-S3 DevKitC-1 (N16R8) | Relay timing (skeleton) |
 
 ## Layout
 
@@ -45,4 +48,4 @@ mkdir projects/<name> && cd projects/<name>
 pio project init --board <board_id>
 ```
 
-Then add a row to the table above.
+Then add a row to the table above. A ready-made skeleton (platformio.ini, `src/main.cpp`, README, boilerplate dirs) can be copied from `projects/advanced-c-blink`.
