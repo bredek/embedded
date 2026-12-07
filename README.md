@@ -15,6 +15,7 @@ A collection of my embedded projects. Each project lives in its own folder under
 | [module-2.3-superloop](projects/module-2.3-superloop) | ESP32-S3 DevKitC-1 (N16R8) | Superloop (skeleton) |
 | [module-2.5-fan-timer](projects/module-2.5-fan-timer) | ESP32-S3 DevKitC-1 (N16R8) | Fan timer (skeleton) |
 | [module-2-final-traffic-light](projects/module-2-final-traffic-light) | ESP32-S3 DevKitC-1 (N16R8) | Traffic light mini-project (skeleton) |
+| [module-3.1-sma](projects/module-3.1-sma) | ESP32-S3 DevKitC-1 (N16R8) | LDR with simple moving average filter and hysteresis-controlled LED |
 
 ## Layout
 
