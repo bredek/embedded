@@ -23,7 +23,7 @@ The device starts in BLINK mode. Each mode change is printed to the serial monit
 
 - `Config`: all parameters as `static constexpr` (pins, intervals, debounce, serial settings), with `static_assert` sanity checks.
 - `Led` and `Blinker`: LED control with `LedState` enum and a non-blocking blink.
-- `Button`: interrupt-driven input. The ISR only sets a `volatile bool` flag; debouncing is done in `loop()` with a "quiet for N ms" algorithm (30 ms by default).
+- `Button`: interrupt-driven input. The ISR fires on both edges (`CHANGE`, so release bounce is debounced too) and only sets a `volatile bool` flag; debouncing is done in `loop()` with a "quiet for N ms" algorithm (30 ms by default).
 - `LoopStats`: measures `loop()` execution time in CPU cycles and prints avg/max/period every 1000 iterations (disable via `Config::kLoopStatsEnabled`).
 - `App`: ties everything together; `setup()` and `loop()` just call `app().init()` and `app().tick()`.
 

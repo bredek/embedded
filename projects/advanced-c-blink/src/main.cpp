@@ -132,7 +132,8 @@ class Button {
   void init(void (*isr)()) {
     pinMode(pin_, INPUT_PULLUP);           // відпущена = HIGH, натиснута = LOW
     stablePressed_ = readPressed();        // якщо тримали кнопку під час старту, це не натискання
-    attachInterrupt(digitalPinToInterrupt(pin_), isr, FALLING);
+    // CHANGE, не FALLING: брязкіт при відпусканні (RISING) теж має перезапускати таймер тиші.
+    attachInterrupt(digitalPinToInterrupt(pin_), isr, CHANGE);
   }
 
   // Викликати в кожній ітерації loop(). Повертає true рівно один раз на натискання.
