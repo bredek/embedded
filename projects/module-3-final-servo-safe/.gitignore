@@ -1,0 +1,6 @@
+.pio/
+.vscode/
+build/
+sdkconfig.*
+!sdkconfig.defaults
+.DS_Store
